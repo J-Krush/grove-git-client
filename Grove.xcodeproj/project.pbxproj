@@ -1,0 +1,543 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A100000001 /* GroveApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000001; };
+		A100000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000002; };
+		A100000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B100000003; };
+		A100000004 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B100000004; };
+		A100000010 /* GitRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000010; };
+		A100000011 /* Branch.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000011; };
+		A100000012 /* FileChange.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000012; };
+		A100000013 /* GitHubRepo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000013; };
+		A100000014 /* GitHubUser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000014; };
+		A100000020 /* ShellExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000020; };
+		A100000021 /* GitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000021; };
+		A100000022 /* GitHubAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000022; };
+		A100000023 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000023; };
+		A100000024 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000024; };
+		A100000030 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000030; };
+		A100000031 /* AuthState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000031; };
+		A100000032 /* RepoState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000032; };
+		A100000040 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000040; };
+		A100000041 /* SidebarRepoRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000041; };
+		A100000042 /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000042; };
+		A100000043 /* DeviceCodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000043; };
+		A100000044 /* RepoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000044; };
+		A100000045 /* BranchPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000045; };
+		A100000046 /* ChangesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000046; };
+		A100000047 /* SaveChangesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000047; };
+		A100000048 /* ShareForReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000048; };
+		A100000053 /* FileChangesDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000053; };
+		A100000049 /* GetProjectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000049; };
+		A100000050 /* CloneProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000050; };
+		A100000051 /* FriendlyErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000051; };
+		A100000052 /* StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000052; };
+		A100000060 /* DesignerErrorMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000060; };
+		A100000061 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100000061; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C100000001 /* Grove.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Grove.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B100000001 /* GroveApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroveApp.swift; sourceTree = "<group>"; };
+		B100000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B100000003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B100000004 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		B100000005 /* Grove.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Grove.entitlements; sourceTree = "<group>"; };
+		B100000010 /* GitRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitRepository.swift; sourceTree = "<group>"; };
+		B100000011 /* Branch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Branch.swift; sourceTree = "<group>"; };
+		B100000012 /* FileChange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileChange.swift; sourceTree = "<group>"; };
+		B100000013 /* GitHubRepo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubRepo.swift; sourceTree = "<group>"; };
+		B100000014 /* GitHubUser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubUser.swift; sourceTree = "<group>"; };
+		B100000020 /* ShellExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShellExecutor.swift; sourceTree = "<group>"; };
+		B100000021 /* GitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitService.swift; sourceTree = "<group>"; };
+		B100000022 /* GitHubAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubAPIService.swift; sourceTree = "<group>"; };
+		B100000023 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		B100000024 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		B100000030 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		B100000031 /* AuthState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthState.swift; sourceTree = "<group>"; };
+		B100000032 /* RepoState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepoState.swift; sourceTree = "<group>"; };
+		B100000040 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		B100000041 /* SidebarRepoRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarRepoRow.swift; sourceTree = "<group>"; };
+		B100000042 /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
+		B100000043 /* DeviceCodeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceCodeView.swift; sourceTree = "<group>"; };
+		B100000044 /* RepoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepoDetailView.swift; sourceTree = "<group>"; };
+		B100000045 /* BranchPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BranchPickerView.swift; sourceTree = "<group>"; };
+		B100000046 /* ChangesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChangesView.swift; sourceTree = "<group>"; };
+		B100000047 /* SaveChangesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveChangesView.swift; sourceTree = "<group>"; };
+		B100000048 /* ShareForReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareForReviewView.swift; sourceTree = "<group>"; };
+		B100000053 /* FileChangesDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileChangesDetailView.swift; sourceTree = "<group>"; };
+		B100000049 /* GetProjectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetProjectView.swift; sourceTree = "<group>"; };
+		B100000050 /* CloneProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloneProgressView.swift; sourceTree = "<group>"; };
+		B100000051 /* FriendlyErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendlyErrorView.swift; sourceTree = "<group>"; };
+		B100000052 /* StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBadge.swift; sourceTree = "<group>"; };
+		B100000060 /* DesignerErrorMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignerErrorMapper.swift; sourceTree = "<group>"; };
+		B100000061 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E100000001 = {
+			isa = PBXGroup;
+			children = (
+				E100000002 /* Grove */,
+				E100000099 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E100000099 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C100000001 /* Grove.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E100000002 /* Grove */ = {
+			isa = PBXGroup;
+			children = (
+				B100000001 /* GroveApp.swift */,
+				B100000005 /* Grove.entitlements */,
+				B100000003 /* Assets.xcassets */,
+				E100000010 /* Models */,
+				E100000020 /* Services */,
+				E100000030 /* State */,
+				E100000040 /* Views */,
+				E100000060 /* Utilities */,
+				E100000070 /* Preview Content */,
+			);
+			path = Grove;
+			sourceTree = "<group>";
+		};
+		E100000010 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B100000010 /* GitRepository.swift */,
+				B100000011 /* Branch.swift */,
+				B100000012 /* FileChange.swift */,
+				B100000013 /* GitHubRepo.swift */,
+				B100000014 /* GitHubUser.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E100000020 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B100000020 /* ShellExecutor.swift */,
+				B100000021 /* GitService.swift */,
+				B100000022 /* GitHubAPIService.swift */,
+				B100000023 /* AuthService.swift */,
+				B100000024 /* KeychainService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E100000030 /* State */ = {
+			isa = PBXGroup;
+			children = (
+				B100000030 /* AppState.swift */,
+				B100000031 /* AuthState.swift */,
+				B100000032 /* RepoState.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		E100000040 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B100000002 /* ContentView.swift */,
+				E100000041 /* Sidebar */,
+				E100000042 /* Auth */,
+				E100000043 /* Repo */,
+				E100000044 /* GetProject */,
+				E100000045 /* Shared */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E100000041 /* Sidebar */ = {
+			isa = PBXGroup;
+			children = (
+				B100000040 /* SidebarView.swift */,
+				B100000041 /* SidebarRepoRow.swift */,
+			);
+			path = Sidebar;
+			sourceTree = "<group>";
+		};
+		E100000042 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				B100000042 /* SignInView.swift */,
+				B100000043 /* DeviceCodeView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		E100000043 /* Repo */ = {
+			isa = PBXGroup;
+			children = (
+				B100000044 /* RepoDetailView.swift */,
+				B100000045 /* BranchPickerView.swift */,
+				B100000046 /* ChangesView.swift */,
+				B100000047 /* SaveChangesView.swift */,
+				B100000048 /* ShareForReviewView.swift */,
+				B100000053 /* FileChangesDetailView.swift */,
+			);
+			path = Repo;
+			sourceTree = "<group>";
+		};
+		E100000044 /* GetProject */ = {
+			isa = PBXGroup;
+			children = (
+				B100000049 /* GetProjectView.swift */,
+				B100000050 /* CloneProgressView.swift */,
+			);
+			path = GetProject;
+			sourceTree = "<group>";
+		};
+		E100000045 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B100000051 /* FriendlyErrorView.swift */,
+				B100000052 /* StatusBadge.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		E100000060 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B100000060 /* DesignerErrorMapper.swift */,
+				B100000061 /* Constants.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		E100000070 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				B100000004 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F100000001 /* Grove */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G100000003 /* Build configuration list for PBXNativeTarget "Grove" */;
+			buildPhases = (
+				F100000002 /* Sources */,
+				D100000001 /* Frameworks */,
+				F100000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Grove;
+			productName = Grove;
+			productReference = C100000001 /* Grove.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		H100000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					F100000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = G100000001 /* Build configuration list for PBXProject "Grove" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E100000001;
+			productRefGroup = E100000099 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F100000001 /* Grove */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F100000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000004 /* Preview Assets.xcassets in Resources */,
+				A100000003 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F100000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100000001 /* GroveApp.swift in Sources */,
+				A100000002 /* ContentView.swift in Sources */,
+				A100000010 /* GitRepository.swift in Sources */,
+				A100000011 /* Branch.swift in Sources */,
+				A100000012 /* FileChange.swift in Sources */,
+				A100000013 /* GitHubRepo.swift in Sources */,
+				A100000014 /* GitHubUser.swift in Sources */,
+				A100000020 /* ShellExecutor.swift in Sources */,
+				A100000021 /* GitService.swift in Sources */,
+				A100000022 /* GitHubAPIService.swift in Sources */,
+				A100000023 /* AuthService.swift in Sources */,
+				A100000024 /* KeychainService.swift in Sources */,
+				A100000030 /* AppState.swift in Sources */,
+				A100000031 /* AuthState.swift in Sources */,
+				A100000032 /* RepoState.swift in Sources */,
+				A100000040 /* SidebarView.swift in Sources */,
+				A100000041 /* SidebarRepoRow.swift in Sources */,
+				A100000042 /* SignInView.swift in Sources */,
+				A100000043 /* DeviceCodeView.swift in Sources */,
+				A100000044 /* RepoDetailView.swift in Sources */,
+				A100000045 /* BranchPickerView.swift in Sources */,
+				A100000046 /* ChangesView.swift in Sources */,
+				A100000047 /* SaveChangesView.swift in Sources */,
+				A100000048 /* ShareForReviewView.swift in Sources */,
+				A100000053 /* FileChangesDetailView.swift in Sources */,
+				A100000049 /* GetProjectView.swift in Sources */,
+				A100000050 /* CloneProgressView.swift in Sources */,
+				A100000051 /* FriendlyErrorView.swift in Sources */,
+				A100000052 /* StatusBadge.swift in Sources */,
+				A100000060 /* DesignerErrorMapper.swift in Sources */,
+				A100000061 /* Constants.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		G100000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		G100000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		G100000020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Grove/Grove.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Grove/Preview Content\"";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grove.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		G100000021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Grove/Grove.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Grove/Preview Content\"";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grove.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		G100000001 /* Build configuration list for PBXProject "Grove" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G100000010 /* Debug */,
+				G100000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G100000003 /* Build configuration list for PBXNativeTarget "Grove" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G100000020 /* Debug */,
+				G100000021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = H100000001 /* Project object */;
+}
